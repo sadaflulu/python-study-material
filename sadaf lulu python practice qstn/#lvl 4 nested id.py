@@ -29,26 +29,26 @@
 # else:
 #     print("not eligible for driving liscence")
 #19
-# discount_amount=float(input("enter the discount amount:-"))
-# if discount_amount>=5000:   
+# amount=float(input("enter the discount amount:-"))
+# if amount>=5000:   
 #     customermembership=input("do you have membership(yes or no):-")
 #     if customermembership=="yes":
-#         print(discount_amount*0.1)
+#         print(amount*0.1)
 #     else:
 #         print("take customer membership for discount")
 # else:
 #     print("the amount is not greater than 5000")
 #20
-ctlab=input("do you want to access computer lab,(yes or no):- ")
-staff_student=input("are u student or staff from here?(yes or no):-")
-if ctlab=="yes"and staff_student=="yes":
-    valid_id=input("do you have valid id card(yes or no):-")
-    if valid_id=="yes":
-        print("you can access the computer lab")
-    else:
-        print("you need a valid id")
-else:
-    print("if you need to access computer lab you want to be a staff or student")
+# ctlab=input("do you want to access computer lab,(yes or no):- ")
+# staff_student=input("are u student or staff from here?(yes or no):-")
+# if ctlab=="yes"and staff_student=="yes":
+#     valid_id=input("do you have valid id card(yes or no):-")
+#     if valid_id=="yes":
+#         print("you can access the computer lab")
+#     else:
+#         print("you need a valid id")
+# else:
+#     print("if you need to access computer lab you want to be a staff or student")
 
 
 

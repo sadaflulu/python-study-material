@@ -1,0 +1,5 @@
+file=open('data.txt','w')
+data1=["department:cs",
+       "status:active"]
+file.writelines(data1)
+file.close()

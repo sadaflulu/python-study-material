@@ -10,19 +10,19 @@
 #         print("*",end="")
 #     print()
 #eg 3
-# for i in range (1):
-#     for j in range (4):
-#         print("*",end="")
-#     print()
-#     for j in range (2):
-#         print("*",end="  ")
-#     print()
-#     for j in range (2):
-#         print("*",end="  ")
-#     print()
-#     for j in range (4):
-#         print("*",end="")
-#     print()
+for i in range (1):
+    for j in range (4):
+        print("*",end="")
+    print()
+    for j in range (2):
+        print("*",end="  ")
+    print()
+    for j in range (2):
+        print("*",end="  ")
+    print()
+    for j in range (4):
+        print("*",end="")
+    print()
 #while loop
 #eg1 
 # i=1
@@ -41,12 +41,12 @@
 #     print (n,"X",i,"=",n*i)
 #     i=i+1
 #eg 4
-n=5
-fact=5
-i=1
-while i <= n:
-    fact=fact*1
-    i=i+1
-print(fact)
+# n=5
+# fact=1
+# i=1
+# while i <= n:
+#     fact=fact*i
+#     i=i+1
+# print(fact)
 
 

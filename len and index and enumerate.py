@@ -27,10 +27,10 @@
 
 
 
-You can use _ to ignore the item:
-fruits = ["Apple", "Mango", "Orange"]
-for index, _ in enumerate(fruits):
-    print(index)
+# You can use _ to ignore the item:
+# fruits = ["Apple", "Mango", "Orange"]
+# for index, _ in enumerate(fruits):
+#     print(index)
 
 
 
